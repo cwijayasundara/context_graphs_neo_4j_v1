@@ -1,0 +1,13 @@
+# Curated canonical → [aliases] map for entity resolution.
+# Add entries only when two independent extractions disagree on a name.
+
+Lenny Rachitsky:
+  - Lenny
+  - Lenny R.
+
+Brian Balfour:
+  - Balfour
+
+Airbnb:
+  - AirBnB
+  - Air BnB

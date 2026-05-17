@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Airbnb",
+    "industry": "Marketplaces",
+    "hq": "San Francisco, CA",
+    "founded": 2008,
+    "stage": "Public"
+  },
+  {
+    "name": "Stripe",
+    "industry": "Fintech / Payments",
+    "hq": "South San Francisco, CA",
+    "founded": 2010,
+    "stage": "Private"
+  },
+  {
+    "name": "Notion",
+    "industry": "Productivity SaaS",
+    "hq": "San Francisco, CA",
+    "founded": 2013,
+    "stage": "Private"
+  }
+]

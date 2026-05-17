@@ -1,0 +1,31 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*cache*/
+*_cache/
+*_cacle/
+dist/
+build/
+*.tsbuildinfo
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Data caches
+data/transcripts/*.json
+data/transcripts/*.html
+data/transcripts/*.md
+!data/transcripts/.gitkeep
+
+# Editor
+.vscode/
+.idea/
+*.swp
+.DS_Store
